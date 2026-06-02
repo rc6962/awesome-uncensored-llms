@@ -34,3 +34,8 @@ A curated list of uncensored and abliterated LLMs, tooling for running them loca
 ## Contributing
 
 PRs welcome — add models, tools, or guides.
+
+
+---
+
+*Last reviewed: 2026 — see [littleusedbox.com](https://littleusedbox.com) for live pricing.*
